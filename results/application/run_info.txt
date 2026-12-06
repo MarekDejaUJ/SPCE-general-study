@@ -1,0 +1,7 @@
+seed SPCEgenapp1.0|stream=71a8cdb94b12463e|an=main
+units 38 treated 22 control 16
+T_pre 6 years 2008-2019
+certified true failed_fits 0
+lambda_M 0.0 lambda_D 10.0
+calibrated m_obs 0.0001 calibrated_early m_obs 0.0001
+julia 1.12.6

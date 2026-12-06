@@ -1,0 +1,9 @@
+rule,estimate,estimate_lo,estimate_hi,p,ci_lo,ci_hi,check_p,reject
+matched,10.3245,10.3245,10.3245,0.0001,8.14634,12.5949,0.223,true
+differenced,7.87838,7.87838,7.87838,0.0001,5.46204,10.1733,0.6282,true
+early,8.20466,8.20466,8.20466,0.0001,5.98589,10.3206,0.7607,true
+combined,NaN,7.87838,10.3245,0.0001,5.46204,12.5949,0.6282,true
+combined_early,NaN,8.20466,10.3245,0.0001,5.98589,12.5949,0.7607,true
+calibrated,NaN,NaN,NaN,0.0001,NaN,NaN,NaN,true
+calibrated_early,NaN,NaN,NaN,0.0001,NaN,NaN,NaN,true
+did_ri,7.49357,7.49357,7.49357,0.0001,NaN,NaN,NaN,true

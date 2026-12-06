@@ -1,0 +1,21 @@
+# Deviations from protocol SPCE_GEN_PLAN_v1.1 (token f5abf181dfb96162)
+
+| Date | Item | Departure | Reason | Effect on results |
+|---|---|---|---|---|
+| 2026-12-05 | Section 3, classification table, row `level`, Block A, differenced comparison | The protocol lists the premise of P2 as holding. P2 is proved for the two-way model without a factor term; the Block A mechanism contains two factor terms (l1 f1_t and the trend l2 f2_t), so the premise of P2 does not hold in Block A. | Error of the protocol, found when Block A was read against the classification. | None on the registered results; the paper reports the protocol's classification and the observed verdicts side by side and names the error. |
+| 2026-12-05 | Mechanism diagnostic | An unregistered diagnostic (40 replications of one cell, development stream, one workstation) measured the gaps between treated units and their weighted donors in level and trend loading. | To explain the level-selection result. | Reported as a diagnostic, outside the registered results. |
+| 2026-12-05 | Section 8, null grid | The two null array tasks reached the 4 h time limit at 7,904 of 18,000 chunk files; the grid resumed as job 6509289 (64 cores, 2.5 h limit), finished chunks skipped as section 7 provides. | Time limits were sized below the cost of the N = 180 cells of Block B. | None (resumption by chunk is part of the protocol). |
+| 2026-12-05 | Variant diagnostic of the differenced comparison | An unregistered diagnostic (development stream, one workstation, B = 199) compared the registered differenced comparison with a demeaned variant (weights fitted on outcomes centred by each unit's mean over the fit years, as in the demeaned synthetic control of Ferman and Pinto 2021, Prop. 2) and with an intercept variant on all pre-years. Cells: the five theory cells with n1 = 30 (100 replications), five robustness cells with n1 = 30 and rho = 0.5 (100 replications), theory level with n1 = 100 (30 replications). | To find a fix for the level-selection failure before any registered rerun. | None on the registered results; a variant enters only through a protocol v1.2 registered before its production run. |
+| 2026-12-05 | Further variant diagnostics | Unregistered diagnostics on the development stream (one workstation, B = 199, 30 to 100 replications): a same-sign combined rule; the centred fit with a fit-window baseline in 11 cells; power at delta 0.25 and 0.50, level selection with an effect, shares and counts, T_pre = 12. | To choose the comparisons registered in protocol v1.2. | None on the registered results of v1.1; protocol v1.2 states that its choice of comparisons was informed by these diagnostics (section 11). |
+
+# Deviations from protocol SPCE_GEN_PLAN_v1.2 (frozen 2026-12-06)
+
+| Date | Item | Departure | Reason | Effect on results |
+|---|---|---|---|---|
+| 2026-12-06 | Section 7, reproduction check, Ares cells (theory 19-24, null1, effect1; 172,000 replications shared with v1.1) | The truth differs from v1.1 in the last binary digit (largest relative difference 2.2e-16) in 483 replications, all in the four effect1 cells with heterogeneous effects at n1 = 10 (complete, level, shock_in, trend). The matched estimate differs by more than the relative 1e-8 of section 7 in 13 replications, the lower limit in 16 and the upper limit in 19 (largest relative difference 2.6e-6). The matched p-value, the matched pre-intervention check and the DiD-RI p-value agree exactly in all 172,000 replications. | Ares (Intel Xeon) and Lem rounded differently: a sum in the heterogeneous effects, and the weight solver, which stops at the KKT tolerance 1e-8, so the weights and the estimates may differ at about that order. The tolerance of section 7 was set from a comparison of 9 cells on two processors and was too tight for the solver. | None on any test decision. Bias, RMSE and coverage of the matched comparison change at the order of 1e-6 at most in 19 of 172,000 replications. |
+
+# Note on the text of protocol v1.2
+
+| Date | Item | Note |
+|---|---|---|
+| 2026-12-06 | Section 2, sentence "Neither the weights, the penalty nor the baseline read year T_pre." | The sentence holds for the early-baseline comparison. The differenced comparison reads year T_pre in its lead baseline, as the definition in the same section states; the computations follow the definitions. |

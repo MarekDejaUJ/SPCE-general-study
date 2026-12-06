@@ -1,0 +1,21 @@
+{
+  "title": "Synthetic permutation tests under selection: protocols, code and results",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Deja, Marek",
+      "affiliation": "Jagiellonian University, Krakow, Poland",
+      "orcid": "0000-0003-0015-2322"
+    }
+  ],
+  "description": "Registered protocols, simulation code, results and an application (2014 Medicaid expansion) of a study of synthetic permutation tests for small treated groups under selective assignment: exactness under randomized designs and under selection on variables a comparison does not read, centred comparisons, combined and calibrated rules, planning.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "randomization test",
+    "synthetic control",
+    "selective assignment",
+    "Monte Carlo simulation",
+    "observational studies"
+  ],
+  "language": "eng"
+}
