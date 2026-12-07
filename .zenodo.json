@@ -8,7 +8,7 @@
       "orcid": "0000-0003-0015-2322"
     }
   ],
-  "description": "Registered protocols, simulation code, results and an application (2014 Medicaid expansion) of a study of synthetic permutation tests for small treated groups under selective assignment: exactness under randomized designs and under selection on variables a comparison does not read, centred comparisons, combined and calibrated rules, planning.",
+  "description": "Registered protocols, simulation code, results and an application (2014 Medicaid expansion) of a study of synthetic permutation tests for small treated groups under selective assignment: exactness under randomized designs and under selection on variables a comparison does not read, centred comparisons, combined and calibrated rules, simulation-based power analysis.",
   "license": "cc-by-4.0",
   "keywords": [
     "randomization test",
@@ -17,5 +17,13 @@
     "Monte Carlo simulation",
     "observational studies"
   ],
-  "language": "eng"
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24920707",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
 }

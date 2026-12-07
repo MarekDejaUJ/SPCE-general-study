@@ -31,7 +31,7 @@ results/application/        main.csv, yearly.csv, run_info.txt, panel_counts.txt
 
 Each `code/*` folder with Julia code has its own `Project.toml` and `Manifest.toml`, which fix every
 package version, including the commit of SyntheticPermutationTests.jl. The row files of the simulation
-(one line per replication) are archived separately: [DOI to be added].
+(one line per replication) are archived separately: https://doi.org/10.5281/zenodo.24920707.
 
 ## Reproducing the simulation
 
